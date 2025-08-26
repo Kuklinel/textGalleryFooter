@@ -1,0 +1,31 @@
+body{
+  text-align: center;
+  background-color: black;
+  font-family: Arial, Helvetica, sans-serif;
+ 
+}
+
+h1{
+  font-size: 60px;
+  /*Подключение градиента - создание градиентного текста*/
+  background: linear-gradient(90deg, #ff0080, #7928ca, #4cc52b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /*подключение анимации: название функции()*/
+  animation:mult 5s infinite linear;
+  background-size: 300%;
+}
+
+@keyframes mult{
+  0%{
+    background-position: 0%;
+  }
+  100%{
+    background-position: 100%
+  }
+    
+}
+p{
+  color: white;
+  font-size: 30px;
+}
